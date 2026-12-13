@@ -229,4 +229,4 @@ The U1 is not a standard Klipper/Moonraker host. The plugin handles these differ
 - **Target home resolution**: The installer always resolves paths to `/home/lava` regardless of which user invokes the script.
 - **Python virtualenv**: The venv is created inside the persistent repo directory so it survives reboots.
 
-For more details about the Extended Firmware's persistence model, see the [SnapmakerU1-Extended-Firmware documentation](https://github.com/SnapmakerU1-Extended-Firmware).
+For more details about the Extended Firmware's persistence model, see the [SnapmakerU1-Extended-Firmware documentation](https://github.com/paxx12-snapmaker-u1/SnapmakerU1-Extended-Firmware).
