@@ -7,13 +7,15 @@ The official LMNT Marketplace plugin for Klipper. This component enables secure,
 > The PAXX12 Extended Firmware is supported with a dedicated installation flow, persistent storage across reboots, and automatic WiFi credential preservation.
 > See the [Snapmaker U1 Installation Guide](docs/snapmaker_u1.md) for details.
 
-## Demo: Mutli-color print-on-demand support with the U1
+## Demo: Multi-Color Print-on-Demand with the Snapmaker U1
 
-[![Snapmaker U1 integration demo](https://img.youtube.com/vi/wa4FWRCFPCA/hqdefault.jpg)](https://youtu.be/wa4FWRCFPCA)
+[![Snapmaker U1 Multi-Color Print-on-Demand Demo](https://img.youtube.com/vi/viGsDtRHi2s/maxresdefault.jpg)](https://youtu.be/viGsDtRHi2s)
 
-End-to-end test: LMNT marketplace purchase, print authorization, cloud slicing using native Orcaslicer profiles, encrypted G-code stream, full print on U1 (tool change included). No clear-text model downloads, or local slicing.
+End-to-end production workflow: multi-color `.3mf` upload, multi-store publishing to Etsy and Shopify, order checkout, Fulfillment Hub claim, cloud slicing using native OrcaSlicer profiles, encrypted G-code streaming directly to the Snapmaker U1 (4-toolhead changes included), Shippo shipping label generation, and automatic storefront fulfillment sync. No raw STL downloads or local slicing required.
 
-**U1-specific Install & configuration:** [docs/snapmaker_u1.md](docs/snapmaker_u1.md)
+* **2-Minute Overview:** [Watch on YouTube](https://youtu.be/viGsDtRHi2s)
+* **Full 13-Minute Real-Time Walkthrough:** [Watch on YouTube](https://youtu.be/y1uIu3xSEgk)
+* **U1-Specific Install & Configuration:** [docs/snapmaker_u1.md](docs/snapmaker_u1.md)
 
 ## Requirements
 
