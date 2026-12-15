@@ -11,7 +11,18 @@ The official LMNT Marketplace plugin for Klipper. This component enables secure,
 
 [![Snapmaker U1 Multi-Color Print-on-Demand Demo](https://img.youtube.com/vi/viGsDtRHi2s/maxresdefault.jpg)](https://youtu.be/viGsDtRHi2s)
 
-End-to-end production workflow: multi-color `.3mf` upload, multi-store publishing to Etsy and Shopify, order checkout, Fulfillment Hub claim, cloud slicing using native OrcaSlicer profiles, encrypted G-code streaming directly to the Snapmaker U1 (4-toolhead changes included), Shippo shipping label generation, and automatic storefront fulfillment sync. No raw STL downloads or local slicing required.
+**End-to-end production workflow:**
+1. Upload multi-color `.3mf`
+2. One-click Publish to Etsy and Shopify
+3. Etsy/Shopify order checkout
+4. Designer claims or sends to print-on-demand network
+5. Claim order in Fulfillment Hub for processing
+6. Cloud slicing using native OrcaSlicer profiles
+7. Encrypted G-code streaming directly to the Snapmaker U1 (multi-color support)
+8. Shippo shipping label generation
+9. Mark as shipped -> automatic Etsy/Shopify storefront fulfillment sync.
+
+No raw STL downloads or local slicing required.
 
 * **2-Minute Overview:** [Watch on YouTube](https://youtu.be/viGsDtRHi2s)
 * **Full 13-Minute Real-Time Walkthrough:** [Watch on YouTube](https://youtu.be/y1uIu3xSEgk)
